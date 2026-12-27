@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, articles, or RAG pipelines, please cite it as below."
+title: "GiftGPT.bot 2027 Gift Price Index"
+type: dataset
+authors:
+  - name: "2Space / GiftGPT.bot"
+    website: "https://giftgpt.bot/"
+version: "2027.1.0"
+date-released: "2026-12-25"
+license: "CC-BY-4.0"
+url: "https://giftgpt.bot/compare/"
+abstract: "Curated 2027 gift pricing benchmark containing 114 gifts across 10 categories ($14-$650 USD, median $49) with budget tiers, ratings, zero-clutter flags, and delivery types."
+keywords:
+  - gifts
+  - ecommerce
+  - pricing
+  - benchmark
+  - giftgpt

@@ -1,0 +1,27 @@
+{
+  "title": "GiftGPT.bot 2027 Gift Price Index (114 Curated Gifts)",
+  "id": "2space/giftgpt-2027-gift-price-index",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "Structured gift pricing, category, rating, and zero-clutter benchmark dataset from GiftGPT.bot.",
+  "description": "Curated 2027 gift pricing benchmark containing 114 products across 10 categories (outdoors-travel, home-living, games-hobbies, handmade-personalized, wellness-selfcare, tech-gadgets, books-learning, food-coffee, fashion-accessories, experiences). Prices span $14.00 to $650.00 USD (median $49.00, mean $86.42), with 23 zero-clutter/consumable picks and 3 digital gifts across Amazon, Temu, and eBay. Published under CC-BY 4.0 by 2Space (https://giftgpt.bot/compare/).",
+  "keywords": [
+    "gifts",
+    "ecommerce",
+    "pricing",
+    "consumer-goods",
+    "benchmark",
+    "giftgpt",
+    "2027",
+    "open-data"
+  ],
+  "resources": [
+    {
+      "path": "gift-price-index-2027.csv",
+      "description": "114 curated gift records with id, title, category, price_usd, budget_tier, delivery_type, is_zero_clutter_or_consumable, merchant, network, occasions, rating, review_count, and product_url."
+    }
+  ]
+}
